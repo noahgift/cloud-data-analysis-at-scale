@@ -1,6 +1,6 @@
 # Data Analysis at Scale in the Cloud
 
-Course taught at [Duke MIDS](https://datascience.duke.edu/noah-gift), Spring 2020-2022 by [Noah Gift](https://www.noahgift.com/).  
+Course taught at Duke MIDS, Spring 2020-2022 by [Noah Gift](https://www.noahgift.com/).  
 * This is the [course syllabus](https://noahgift.github.io/cloud-data-analysis-at-scale/syllabus).
 * These are the [projects in the course](https://noahgift.github.io/cloud-data-analysis-at-scale/projects)
 * This the [week by week calendar](https://noahgift.github.io/cloud-data-analysis-at-scale/calendar-2022)
@@ -113,8 +113,6 @@ These resources could be helpful after starting this course.
 
 ### Student Example Projects
 
-* [434 Analytics Application Development by Steve Depp](http://www.stevedepp.com/learn/school/msds/de/434.html)
-* [462 Computer Vision by Steve Depp](http://www.stevedepp.com/learn/school/msds/ai/462.html)
 
 #### *A practical guide to Data Science, Machine Learning Engineering and Data Engineering*
 
